@@ -1,0 +1,27 @@
+MobiPC - Naya UI (27 Dec 2026)
+
+UPLOAD KAISE KARE
+Poore folder ki files GitHub Pages repo mein upload karein. index.html ke saath
+ui2.css aur vendor/lab3d.js bhi zaroori hain. Phir dono devices par page hard refresh karein
+(3D lab sync mein naye materials hain, isliye dono par naya version hona chahiye).
+
+KYA BADLA
+- Dashboard: sidebar (phone par neeche), host control, Connection Hub, saved devices, dark/light.
+- Whiteboard: icon toolbar, quick colors, selection tray, 8-handle group move/resize,
+  image/text/drawing drag, image preview (double click / preview button).
+- 3D Lab: naya three.js renderer, lakdi ki table, object picker aur catalog, selected card,
+  joystick, micro-step buttons, Mixing Studio side panel.
+- Remote control: Mouse / Keyboard / Apps / More tabs, text type karke Send.
+
+JAANCHA GAYA (desktop aur phone size browser emulation mein)
+- Image, text, drawing aur group drag; joystick; layout screenshots.
+
+NAHI JAANCHA GAYA
+- Asli phone, Supabase login, do devices ke beech sync aur asli remote control.
+
+----- 3D LAB UPDATE (27 Dec) -----
+Upload: index.html, ui2.css, vendor/lab3d.js (zaroori). Upload ke baad Ctrl+F5 / hard refresh.
+1. Hang: scene ruka ho to dobara nahi banta; dheemi device par resolution apne aap kam hota hai.
+2. Beaker girane/khiskane par paani hilta hai, tez girne par chhinte.
+3. Mixing: tel+paani alag parat, ret neeche baithti hai, mitti = keechad, gas = bulbule.
+4. "Laws / Prayog" button: 12 prayog. Ye sirf usi device par chalte hain (sync nahi).

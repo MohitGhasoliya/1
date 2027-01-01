@@ -1,0 +1,18 @@
+MobiPC: Board aur Lab partial update
+
+Is ZIP mein aapki di hui website ki copy hai. Badlav index.html mein hain.
+
+Kya badla:
+- Hand aur pen ke chhote menus: option chunne par band, tool dobara dabane par khulte hain.
+- Handwriting-to-text ka toolbar button hataya (purana internal code/data delete nahin kiya).
+- Image ko drawing aur text ke neeche dikhaya; normal mode mein image select ho sakti hai.
+- Selection bar compact ki, selected image ka thumbnail aur selected drawings ke removable chips jode.
+- Image/video preview ko fit aur center kiya. Asal image ka local test kiya.
+- Lab ke object-move buttons scene ke neeche rakhe. Scene par focus karke arrow/WASD se horizontal aur Q/E se vertical move hota hai.
+
+Abhi baki / seemayen:
+- Yeh poori site ka complete redesign nahin hai. Mixed image + drawing multi-selection, asli draggable joystick aur photo-realistic PBR lab abhi nahin bane hain.
+- Diya gaya Three.js code integrate nahin hua: existing lab apna WebGL renderer use karta hai; chat mein paste kiya module bhi HTML formatting se toota hua hai. Use integrate karne ke liye renderer integration aur saaf module ki zaroorat hai.
+- Light/dark theme ki purani suvidha rakhi hai; sab screens ka naya theme design abhi baaki hai.
+- Desktop aur mobile Chromium mein hand menu, board image selection, basic lab, keyboard movement, ek image preview aur JS error check hua. Video, remote sync, sab devices, physics aur sari selection/layer combinations test nahin hui hain.
+- Website deploy nahin ki gayi. Live data se pehle backup lekar test karein. GitHub Pages par publish karne ke liye project ki files apne existing repository mein update karein.

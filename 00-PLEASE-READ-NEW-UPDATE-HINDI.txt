@@ -1,0 +1,51 @@
+MobiPC — More, Voice aur Mobile UI update
+========================================
+
+ZAROORI: Yeh ZIP source update hai, naya APK nahin. Ismein pehle se maujood
+app-download/MobiPC-debug.apk PURANA 0.2.0 build hai. Usmein Android native
+panel aur nayi supported sites ke changes NAHIN hain. Naya APK banaye bina
+phone app mein ye native changes nahin dikhenge.
+
+INSTALL
+1. Project root ke saare files GitHub Pages repository mein upload/replace karein.
+   Website reload karein. Dono devices par naya index.html aur ui2.css zaroor ho.
+2. Android source ko build karein: GitHub Actions -> Build Android debug APK ->
+   Run workflow. Ya Android SDK 35, Java 17 aur Gradle 8.10.2 ke saath android/
+   mein `gradle assembleDebug` chalayein. APK artifact install karne se pehle
+   apne source aur signature par bharosa karein. GitHub Actions debug signature
+   purane app se alag ho sakta hai; Android update reject kar sakta hai.
+3. Android app https://mohitghasoliya.github.io/Remote-/ kholti hai; apne
+   deployment ka pata alag ho to source ke ORIGIN/URL aur bridge security ko
+   samajhkar configure karein. Naya app aur naya webpage dono zaroori hain.
+
+KYA BADLA
+- More -> Apps mein Gmail, Drive, Translate, News, Calendar, Docs, Reddit,
+  Spotify aur maujooda Google, YouTube aadi hain. Search Google field se
+  connected device par Google search request bhejein. Android phone ke owner
+  ko request approve karni hogi; sirf supported HTTPS sites ki anumati hai.
+- More -> Shortcuts aur voice: "copy this page link", "copy page link",
+  "is page ka link copy kar", "इस पेज का लिंक कॉपी करो". Windows PC par
+  browser focused ho; link PC ke clipboard mein copy hota hai, controller
+  device mein automatically nahin aata. Focus/address selection browser ke
+  hisaab se badal sakti hai; remote screen par check karein.
+- "copy image address" aur "open details": pehle remote PC par image/item
+  ke upar pointer move karein. Command context menu kholta hai; usmein Copy
+  image address ya details manually chunein. App image pehchan ya menu item
+  select nahin karti. Android par image long-press karke manually chunein.
+- History, downloads, fullscreen, next/previous tab, find, bookmark aur anya
+  supported in-page commands; PC browser/agent ko focus aur control chahiye.
+  Voice language sahi chunein. Browser ya Android speech service aur microphone
+  permission zaroori hain. Speech recognition imperfect hai; one-shot mode mein
+  review on rakhein. Wake mode commands bina review chal sakte hain.
+- 3D lab portrait/landscape mein compact controls. Android source mein native
+  connection panel dashboard par dikhega; board, lab, viewer aur file/notes
+  workspace mein chhupega. Sharing ka foreground notification/permission band
+  nahin hota; control aur sharing sirf explicit permission se chalte hain.
+
+TEST AUR SEEMAYEIN
+Local Chromium mein portrait 390x844 aur landscape 844x390 layout dekhe.
+Mock control channel se copy-link keys, pointer context menu, Google Android
+request, kuch site commands aur native panel messages check kiye. Real Android
+build/install, microphone, PC agent, actual sharing/clipboard, approval dialogs,
+and network par end-to-end testing nahin hui. Android SDK/Gradle uplabdh na hone
+ke kaaran is environment mein APK rebuild nahin hua.

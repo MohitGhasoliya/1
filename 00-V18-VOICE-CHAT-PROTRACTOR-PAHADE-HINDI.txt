@@ -1,0 +1,29 @@
+MobiPC v18 update (31 Dec 2026)
+================================
+Badle huye files: index.html, update.css, ai-chat.js, toolbox.js (+ tests/voice-heard-v18-test.cjs). Poora folder GitHub Pages par upload karke Ctrl+Shift+R karein.
+
+1. VOICE
+- Sabhi voice (Voice assistant, Board voice, File voice) mein Speech language ab har baar English se shuru hoti hai, aur "Review speech / Review one-shot" band (unchecked) rehta hai. Pehle Chrome purani chuni hui Hindi/review value wapas bhar deta tha; ab autocomplete band hai aur page load par default set hota hai. Baad mein aap khud badal sakte hain.
+- "select in page mode / mood / pace mode", "select global mode", "select all mode" sab sahi chalte hain.
+- Galat suni hui command words sahi guess hote hain: "such/research/serch about ...", "you tube", "new tap", "scrol", "glow ball" wagairah. Search ke shabd (jaise "mood board") badle nahi jaate.
+- Current page YouTube par ho (ya Search method = YouTube) to "search about Mr Indian Hacker" wahin YouTube mein search karta hai. "search in new tab about ..." ya "new tab me search karo ...", "... new tab me search karo" naye tab mein khulta hai.
+- "Mr Indian Hacker on YouTube / youtube pe ..." bolne se us baar ke liye YouTube chun liya jata hai.
+- Browser jis tab mein hai woh MobiPC nahi dekh sakta, isliye Auto sirf MobiPC se khole gaye site ko yaad rakhta hai. Zarurat ho to Search method manually chunein.
+
+2. BOARD / LAB TOP BAR
+- Upar ka chevron (⌃) top bar chhupata hai, chhote chevron (⌄) se wapas aata hai. Header ke buttons ab wrap hote hain, isliye chat panel khulne par bhi chevron kat kar nahi chhupta.
+
+3. AI CHAT (ChatGPT / Gemini)
+- ChatGPT aur Gemini apni site ko kisi aur website ke andar (iframe) khulne se rokte hain. Yeh unki security policy hai, hum bypass nahi kar sakte. Isliye ab "Side window" button hai: chat screen ke right edge par alag window mein khulti hai (login ke saath), board uske bagal mein rehta hai.
+- Panel mein URL bar bhi hai: koi bhi link daal kar Go dabayein. Agar site block karti hai to "Side window kholo" ka hint aata hai.
+- Phone par popup tab ban jata hai.
+
+4. 3D LAB
+- Load hote waqt ab 2D jaisa scene nahi dikhta; spinner ke saath "3D lab load ho raha hai..." dikhta hai, 3D ready hote hi room khulta hai. Agar 3D engine load na ho to purana 2D view wapas aata hai.
+
+5. TOOLBOX
+- Protractor: hare aur peele teer (➤) ko arc par ghumakar angle chunein (area peela dikhta hai, angle likha aata hai). Phir pen se baseline ya kisi teer ke paas line kheenchiye, line seedhi us par chipak jaati hai. Laal point (vertex) se shuru karke bhi bana sakte hain.
+- Table / Pahade: 1-10, 11-20, 21-30 ya kuch bhi (se..tak), ya sirf chune hue pahade (jaise 7, 12, 15). Har pahada 1 se kitne tak chalega yeh bhi chun sakte hain. "Dar (rate) ke hisab se" mode: jaise 3 kg = ₹21. Board par image ban kar aata hai. "Khali table" tab mein rows/columns chun sakte hain.
+- Naye tools: Graph paper, Lined paper, Clock, Shapes, Fraction, Calendar, QR code, Random naam, Scoreboard.
+
+Test: ye sab Playwright (Chromium) mein check kiya gaya hai. Asli microphone, asli ChatGPT/Gemini login aur apna phone/PC connection aapko khud check karna hoga. Android APK dobara nahi banaya gaya.

@@ -1,0 +1,55 @@
+MobiPC connection fix — setup और ज़रूरी सीमाएँ
+============================================
+इस पैकेज में WebRTC ICE candidates की delivery, खोया हुआ answer दोबारा भेजने,
+और connection के errors में सुधार किया गया है। इससे direct connection के कुछ bugs ठीक
+हो सकते हैं, लेकिन हर network पर TURN के बिना connection की गारंटी नहीं है।
+
+बहुत ज़रूरी: screenshot में वेबसाइट /1/ है, जबकि शामिल Android app /Remote-/ खोलता है।
+इस ZIP का नया index.html और बाकी files उन दोनों GitHub Pages paths पर deploy करें
+जिन्हें दोनों devices वास्तव में खोलते हैं, या दोनों को एक ही deployment पर लाएँ। पुराने
+APK का Android URL बिना rebuild नहीं बदलेगा। /Remote-/ पर नया site publish करने से
+उस APK का website code update हो सकता है; APK यहाँ rebuild नहीं किया गया। डिवाइस पर
+पूरी तरह page/app बंद करके दोबारा खोलें। Android screen share की system permission
+और हर request की owner approval पहले की तरह आवश्यक है।
+
+Backend की वास्तविक स्थिति
+-------------------------
+ZIP में Supabase project का database schema, RLS policies, deployed backend या TURN
+server नहीं हैं। इस कारण Supabase database, realtime authorization, server availability,
+RLS और live deployment को इस पैकेज से verify या बदलना संभव नहीं था। Production उपयोग
+से पहले इन्हें audit और वास्तविक test करें। केवल भरोसेमंद test devices उपयोग करें।
+
+TURN relay लगाने का तरीका (जिस network पर direct connection न चले)
+-----------------------------------------------------------------
+1. अपना trusted TURN provider या अलग coturn server चलाएँ। नीचे की Edge Function केवल
+   coturn के use-auth-secret (TURN REST HMAC) credentials बनाती है; TURN server स्वयं
+   नहीं चलाती। TURN host की TLS certificate, firewall, public IP, relay IP/ports और
+   provider configuration जाँचें। UDP के साथ TURN/TCP और TLS विकल्प पर विचार करें।
+2. coturn में अपना मजबूत TURN_SHARED_SECRET server पर सुरक्षित रखें और use-auth-secret
+   configure करें। TURN_URLS में आपके reachable relay URLs हों, जैसे
+   turn:turn.example.com:3478?transport=udp,turns:turn.example.com:5349?transport=tcp
+   (उदाहरण केवल placeholder है)।
+3. supabase/functions/mobipc-ice/index.ts को उसी Supabase project में deploy करें जिसका
+   URL index.html में है (project ref hdjmufrntodgnbnaacve)। Supabase CLI से project
+   root में `supabase functions deploy mobipc-ice --project-ref hdjmufrntodgnbnaacve`
+   चलाया जा सकता है। Supabase dashboard के Edge Function secrets में सेट करें: TURN_SHARED_SECRET, TURN_URLS,
+   MOBIPC_ALLOWED_ORIGIN (उदा. https://mohitghasoliya.github.io), और
+   MOBIPC_ALLOWED_USER_IDS (दोनों test users के Supabase Auth UUID, comma-separated)।
+   Function को SUPABASE_URL और SUPABASE_ANON_KEY भी चाहिए; Supabase runtime में उपलब्ध
+   होने की पुष्टि करें। Secret, user access token या service-role key को website, ZIP,
+   GitHub या chat में न डालें। दोनों devices के users allowlist में होने चाहिए।
+4. Function Supabase Auth से token validate करती है और केवल allowlisted users को 6 घंटे
+   वाले TURN credentials देती है। TURN issuer/relay पर rate limits, quota, monitoring और
+   network hardening अलग से लगाएँ; ये इस code में नहीं हैं। RLS तथा private Realtime
+   policies को हर approved session के participants तक सीमित करना अनिवार्य है। इस issuer
+   में per-session authorization नहीं है। Credentials मिलने का मतलब backend सुरक्षित
+   या screen-sharing authorized होना नहीं है।
+5. दोनों devices पर sign in करें, अलग devices register करें, phone पर Start hosting और
+   Android screen capture prompt accept करें, फिर viewer से request भेजें और owner से
+   approve कराएँ। पहले same Wi-Fi, फिर Wi-Fi बनाम mobile data पर test करें। यदि TURN
+   होने के बाद भी fail हो तो TURN ports, issuer logs (secrets/tokens के बिना), firewall,
+   DNS, RLS और Realtime channel permissions जाँचें। Supabase/Realtime setup failed होने पर
+   TURN अकेला उस error को ठीक नहीं करेगा।
+
+जाँच सीमा: packaged APK, वास्तविक Android device, hosted Supabase और external TURN इस
+वातावरण में live test नहीं हुए। Public production use से पहले स्वतंत्र security review करें।

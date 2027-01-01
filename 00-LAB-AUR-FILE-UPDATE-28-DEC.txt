@@ -1,0 +1,20 @@
+MobiPC Connect - 3D Lab aur file update (28 Dec 2026)
+
+UPLOAD: ZIP ke andar ki saari files GitHub repo ke root par replace karein. vendor folder poora upload karein
+(nayi files: labheat.js, pdf.min.js, pdf.worker.min.js). Phir website par Ctrl+Shift+R dabayein.
+
+Lab
+- 3D lab ke upar chipki purani 2D drawing ka bug theek.
+- Heating: temperature chuno, flame, ubalna, bulbule, bhap, ghatta paani, patthar/ret bachna, ice aur metal pighalna, lakdi jalna.
+- Mixing: patthar neeche baithte hain, ret/mitti alag dikhti hai. "Is cheez ko garam karo" se hot plate par le jayein.
+- Physics ke 22 prayog paas se aur tirche 3D view mein. Physics, chemistry, states, optics room alag dikhte hain.
+- Computer par lab ke button aur panel 80% size mein hain, upar ke option ek line mein.
+- Catalog ke paas "Graphics": Auto, Low, Medium, High. Pasand usi browser mein save rehti hai.
+- 5 naye prayog: ghirni (Atwood), vrittiya gati, Boyle, Snell, Ohm.
+- 5 aur: Pascal, Bernoulli, Coulomb, Faraday, Kepler. Camera ghumate waqt shadow dobara nahi banti (lab halka).
+- Naya lab kamra: khidkiyan, cabinet, shelf, board, chhat ki lights, walnut table. Light theme = din, dark theme = raat.
+Board
+- PDF (pehle 10 page) aur text file (shuru ke 6 page tak) seedha board page par. Video/audio/HTML chhoti window mein.
+- Bhare board par save ab pen uthne ke baad hota hai.
+
+Yeh classroom model hai, asli prayog ka vikalp nahi. Android APK dobara build nahi hui hai.

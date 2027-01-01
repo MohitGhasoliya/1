@@ -1,0 +1,9 @@
+MobiPC Classroom — naya update
+
+1. ZIP ko extract karke folder ke andar ki saari files/folders ek saath GitHub Pages par upload karein. index.html naya classroom homepage hai; remote.html purana Remote / Connect dashboard hai.
+2. Homepage se Start teaching / Open board dabane par isi device par saved local whiteboard khulta hai. Classroom tools, pahade, khali table aur AI panel board mein hain. Remote link se purana Connect dashboard khulta hai.
+3. Homepage mobile/desktop aur light/dark mode ke liye banaya hai. Board ka apna theme control alag hai.
+4. AI panel mein ChatGPT, Gemini aur Website tabs hain. Website mein link daalkar Go karein. Koi site iframe embedding block karti ho to side window ya New tab ka use karein. ChatGPT/Gemini par bhi unki policy ke karan site board ke andar khulna guaranteed nahi hai.
+5. Pahade tool mein range, custom numbers, multiples, preview, rate aur khali table hain. Board par daalo button use karein; mobile par panel ke andar scroll kar sakte hain.
+6. Purane /board/ aur ?board=1 links ko compatible rakhne ki koshish ki gayi hai. Private account/device features ko live deployment par apne setup ke saath dobara test karein.
+7. Yeh website source hai; ZIP mein purana Android APK dobara build nahi kiya gaya hai.

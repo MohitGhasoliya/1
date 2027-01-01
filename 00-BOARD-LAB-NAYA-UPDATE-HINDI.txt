@@ -1,0 +1,17 @@
+MobiPC — बोर्ड और लैब अपडेट
+
+यह ZIP आपके दिए गए प्रोजेक्ट की अपडेट की हुई कॉपी है। मुख्य बदलाव index.html में हैं।
+
+क्या बदला:
+1. Pen, highlighter, eraser और shape से ड्रॉ करते समय इमेज/टेक्स्ट चयन की जगह ड्रॉइंग मिलती है। Select/hand या shape-select में इमेज और टेक्स्ट को चुना और खिसकाया जा सकता है। खाली जगह पर क्लिक करने से चयन हटता है।
+2. चित्र और टेक्स्ट के ऊपर ड्रॉइंग दिखाई देती है और PNG/PDF एक्सपोर्ट में भी उसके ऊपर आती है। इंक के लिए 1–60 का स्लाइडर जोड़ा गया है। मोबाइल में टेक्स्ट के resize/rotate हैंडल भी दिखते हैं।
+3. डार्क थीम में बोर्ड के बाहर की जगह गहरी है; चयनित टेक्स्ट का सफेद बैकग्राउंड हटाया गया है।
+4. इमेज सर्च पैनल में Wikimedia Commons की खोज और Open/Cancel preview है। इंटरनेट जरूरी है। Google Images को iframe में खुला दिखाने की कोशिश नहीं की गई है, क्योंकि Google अक्सर इसकी अनुमति नहीं देता। चित्र के अधिकार और लाइसेंस उसके source पेज पर जाँचें। कुछ होस्ट export/cross-origin रोक सकते हैं।
+5. 3D Lab में zoom +/-/reset, चुनी हुई वस्तु को छोटे चरणों में खिसकाने के बटन और mixer में सामग्री के अनुसार mL, g या L के लेबल हैं। मिश्रण केवल अनुमानित दृश्य blend है; यह कोई chemical reaction, final मात्रा या वास्तविक प्रयोग की भविष्यवाणी नहीं करता। मिश्रित नमूनों के लिए parts उपयोग होते हैं।
+6. Shared video के लिए स्थानीय sound slider जोड़ा है। आवाज तभी सुनाई देगी जब शेयर की गई stream में audio हो; यह दूसरे device का system volume नहीं बदलता। Brightness केवल shared video की स्थानीय preview बदलती है, स्क्रीन की असली brightness नहीं।
+
+जाँच: स्थानीय ब्राउज़र में image/text के ऊपर pen, select/move/deselect, मोबाइल text handles, size slider, lab zoom, mixer units, movement buttons और local video volume जाँचे गए। Image search की UI जाँच mock response से हुई; वास्तविक नेटवर्क, अलग-अलग image hosts, और दो असली devices के बीच sync की जाँच नहीं की गई।
+
+सीमाएँ: विस्तृत chemical-reaction simulator, 100 shapes, सभी वस्तुओं की विश्वसनीय जानकारी, पूरा नया mixer, text merge/grid, अलग pen variants और अन्य सभी माँगे इस अपडेट में पूरी नहीं की गई हैं। पुरानी लैब एक simplified model है; वास्तविक प्रयोग का मार्गदर्शन न समझें।
+
+अपलोड: अपना बैकअप रखें। GitHub Pages में मौजूदा प्रोजेक्ट की index.html को इस ZIP वाली index.html से बदलें और repository के बाकी आवश्यक फाइलें बनाए रखें। यह अपडेट वेबसाइट का source है; इसमें APK दोबारा build नहीं किया गया है। लागू होने के बाद पेज reload करें और दोनों devices पर जाँचें।

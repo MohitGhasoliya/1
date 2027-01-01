@@ -1,0 +1,23 @@
+MobiPC — Board और Voice अपडेट
+
+इंस्टॉल: ZIP खोलें और सारी फाइलें अपनी GitHub Pages साइट के उसी प्रोजेक्ट में अपलोड/कमिट करें। index.html को बदलना जरूरी है। Android APK वेबसाइट लोड करता है; यह ZIP अपने-आप लाइव साइट या APK को अपडेट नहीं करता। Android के नए approved voice sites के लिए नया APK build करना होगा। दोनों डिवाइस पर साइट दोबारा लोड करें और एक ही स्वीकृत कनेक्शन से बोर्ड खोलें। पुराने व नए वर्जन को एक साथ उपयोग न करें।
+
+बोर्ड:
+• Board बटन पर NEW या CONTINUE चुनें। NEW उसी साझा बोर्ड में एक खाली पेज बनाता है; CONTINUE मौजूदा पेज खोलता है। Cancel से कुछ नहीं होता।
+• पेज बटन से छोटे प्रीव्यू, Open और Delete मिलेंगे। Page 1 हट नहीं सकता, उसे Clear से खाली करें। दूसरे पेज हटाने से उनकी सामग्री और स्क्रीनशॉट दोनों डिवाइस से हटते हैं; पुष्टि जरूरी है। Undo/Redo अपनी हाल की कार्रवाई के लिए है।
+• Screenshot बटन से फ्रेम लेने और शेयर की अनुमति देने पर नया बोर्ड पेज बनता है। बोर्ड पर लिखे शब्द और स्ट्रोक साझा होते हैं। नेटवर्क/स्वीकृत कनेक्शन चालू होना जरूरी है। यदि इमेज भेजने की पुष्टि न मिले तो कनेक्शन जांचें और दोबारा शेयर करें।
+• पेन, रंग, आकार, पेज और बैकग्राउंड के बदलाव दूसरे कनेक्टेड बोर्ड तक भेजे जाते हैं। दो अलग स्क्रीन का आकार अलग होने से ज़ूम अलग हो सकता है; Fit दबाएँ। बोर्ड पर टैप करने से खुले आकार/सर्च/इमेज पैनल बंद होते हैं।
+• स्टोरेज और कनेक्शन की सीमा है। यह पूर्ण ऑफलाइन/संघर्ष-रहित डेटाबेस नहीं है; डिस्कनेक्ट पर दोनों तरफ एक साथ एडिट करने से टकराव हो सकता है। महत्वपूर्ण बोर्ड की PNG/PDF कॉपी रखें।
+
+Voice:
+• Home के sidebar में 3D Lab के नीचे Voice खोलें। Global पूरे approved remote device पर, Page focused browser/page पर और All दोनों के supported commands देता है। पहले remote control की अनुमति जरूरी है।
+• Start listening दबाने से पहले mic बंद रहता है। “Keep listening for Hey AI” चालू होने पर समर्थित HTTPS browser wake phrase के बाद आदेश सुनेगा; Stop mic बोलने या Voice screen बंद करने पर सुनना रुकता है। “close voice” और “stop mic” भी बोलकर इस्तेमाल किए जा सकते हैं। Audio browser/device speech provider तक जा सकता है। Android native wrapper में continuous wake उपलब्ध नहीं है; वहाँ हर command अलग से शुरू करें।
+• “open YouTube / Notion / Claude / ElevenLabs / Gmail / Outlook” approved websites को remote browser में खोलता है; login अपने browser में करना होगा। Android पर site खोलने के लिए owner की पुष्टि/इस session की अनुमति लागू रहती है।
+• “select image section” से In-page का Google Images विकल्प चुना जा सकता है। “search a car in image section” इमेज परिणाम खोलता है। Remote स्क्रीन की HTML/चित्र सामग्री ऐप नहीं पढ़ सकता, इसलिए पहला/दूसरा Google चित्र अपने-आप पहचानना या क्लिक करना समर्थित नहीं है। उसे मैन्युअली चुनें।
+• Select all, copy, paste, undo, नया/पिछला/अगला टैब, तीसरा पिछला टैब और reopen जैसे PC शॉर्टकट सक्रिय रिमोट ऐप/ब्राउज़र पर भेजे जाते हैं। Paste उस PC के clipboard को सक्रिय इनपुट में डालता है; ऐप किसी अनदेखे लक्ष्य की पहचान नहीं करता। Android पर सभी PC शॉर्टकट उपलब्ध नहीं हैं।
+• Play/pause और video skip के लिए सक्रिय YouTube पर फोकस आवश्यक है; play/pause टॉगल है, इसलिए वीडियो की वर्तमान स्थिति जाँची नहीं जा सकती। उदाहरण बटन अब केवल क्लिक पर संबंधित आदेश भेजते हैं।
+• बोर्ड की आवाज़ से heading/text, pen/eraser, रंग, नया/अगला/पिछला पेज, undo/redo, zoom और चयनित वस्तु delete जैसे सीमित आदेश मिलते हैं।
+• खुले Notion/Claude/Gmail जैसे पेज पर पहले सही text field को manually focus करें। “type …” से text डालने से पहले पुष्टि माँगी जाती है; “send message/email” या “submit prompt” पर अलग पुष्टि रहती है। यह app remote page पढ़, सही chat/recipient पहचान, या message भेजने की पुष्टि नहीं कर सकती।
+• Voice input सीमित command parser है—arbitrary AI नहीं। Remote content नहीं पढ़ा जाता और गलत पहचान संभव है।
+
+जाँच: इस बदलाव के local desktop/mobile UI, mode switching, mic-off initial state, URL allowlist और command parsing जाँचे गए। वास्तविक दो डिवाइस, live microphone, Android permissions और Windows agent का end-to-end परीक्षण यहाँ नहीं किया गया।

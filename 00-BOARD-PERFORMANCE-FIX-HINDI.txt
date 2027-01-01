@@ -1,0 +1,26 @@
+MobiPC — Board performance fix
+===============================
+
+KYA BADLA
+- Drawing ke dauran har move par purana poora board redraw karne ki jagah
+  unchanged drawing ka cache use hota hai. Eraser aur highlighter bhi rakhe hain.
+- Baar-baar poora board save karne ki jagah rapid updates ko batch kiya hai.
+  Page hide, board close aur board badalne par pending save flush hota hai.
+  Browser storage full ya unavailable ho to warning dikhegi; PNG backup lein.
+- Shared board ke stroke packets par text/image elements baar-baar rebuild
+  nahin hote. Page preview tabhi bante hain jab page list kholi jaye.
+- Bade point batches ko chhote sync packets mein bheja jata hai.
+
+INSTALL
+GitHub Pages / website ke project root mein is ZIP ki index.html ko existing
+index.html se replace karke deploy karein. Dono devices par website reload karein.
+Yeh source update hai: is ZIP mein jo purana APK hai woh rebuild nahin kiya gaya.
+Agar app aapki deployed website kholta hai, website update ke baad reload karein.
+
+TEST AUR SEEMA
+Local Chromium par desktop aur mobile viewport mein drawing, save/reload,
+undo/redo, page preview, board switch aur simulated remote stroke check kiye.
+Pen, eraser aur highlighter ke cached aur full redraw pixels bhi milaye.
+Asli Android device aur do real devices ke network sync ki testing nahin hui.
+Har device, bahut bade board, browser ya network par bilkul hang-free hone ki
+100% guarantee nahin hai. Important boards ka PNG backup rakhein.

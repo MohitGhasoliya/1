@@ -1,0 +1,7 @@
+MobiPC Classroom - Homepage update
+
+1. ZIP के अंदर MobiPC-v14 की सभी फाइलें और folders GitHub Pages repository की root में upload करें। पुरानी फाइलों को replace करें।
+2. Whiteboard पर क्लिक करने से Continue board / New blank board का मौजूदा panel खुलेगा। 3D Science Lab से मौजूदा lab खुलेगी। Remote connect पहले जैसा है।
+3. Homepage पहली बार light mode में खुलेगा; theme button से dark mode चुना जा सकता है। चुना हुआ mode इसी browser में याद रहेगा।
+4. स्कूल का चित्र और गोल image दी गई reference screenshot से लिए गए हैं; अलग original logo/photo नहीं मिला, इसलिए उनकी गुणवत्ता screenshot पर निर्भर है।
+5. Remote sharing और camera को HTTPS तथा अलग-अलग permissions की जरूरत हो सकती है। Android APK दोबारा build नहीं किया गया है।

@@ -1,0 +1,10 @@
+MobiPC Whiteboard update
+
+Is ZIP ko extract karke apni site ki existing files ke upar replace karen. GitHub Pages par deploy karne ke baad browser refresh karen. Yeh source/website update hai; purana Android APK rebuild nahi kiya gaya hai.
+
+- Dashboard ke Whiteboard button par Continue board / New blank page ka choice milta hai. New existing pages ko delete nahi karta, naya page banata hai.
+- Board ki actual boundary ab dikhai deti hai. Zoom par pan aur zaroorat par sliders milte hain; pointer hatne par slider chhup jata hai.
+- Text ya Heading select karke board par area drag karen aur seedha likhen. Ctrl+Enter ya bahar click karne par save, Escape se cancel. Chhote click se default size ka box banta hai.
+- Image select karke up/down se dusri images ke beech layer badlein, ya drawings ki poori layer ke aage/peeche le jayein. Individual drawing strokes ke beech image insert nahi hoti.
+- File viewer ka layout, shape list, page actions ke icons aur light/dark download controls update kiye gaye hain.
+- Existing local boards aur pages ko delete nahi kiya gaya. Important work ka PNG backup rakhna accha rahega.

@@ -1,0 +1,25 @@
+MobiPC — Board, Lab aur Toolbox fixes
+====================================
+
+Is update mein:
+- Desktop Board mein heading/composer canvas ke upar aur drawing toolbar neeche hai.
+- Upar wale arrow se title/top bar collapse hota hai; sirf restore arrow rehta hai, composer aur board tools visible rehte hain. Arrow se top bar wapas khol sakte hain.
+- 100% app zoom par desktop header aur composer compact hain, jisse canvas ke liye zyada jagah milti hai.
+- Vertical board slider upar le jane par page upar, neeche le jane par page neeche jata hai; behavior browser test se verify hai.
+- Main voice assistant “open YouTube and search about …” ko do ordered actions samajhta hai. Search YouTube par hota hai; `opn`, `you tube`, `serch`, `abot` jaise common speech slips bhi correct hote hain. Search ki topic/entity spelling ko bina zarurat nahi badla jata.
+- Board voice mein “setting/seting” ko heading command ke roop mein pehchanta hai; uske baad bola gaya title heading banta hai.
+- Pahade aur blank table ka preview aur board image light/dark theme ke hisab se contrasting rang use karta hai.
+- 3D Lab mein scene beech mein aur Scene/Catalog/Simulation toolbar neeche hai.
+- ChatGPT, Gemini aur custom HTTP(S) link ke liye URL bar ka New tab link ab typed URL kholta hai. `example.com` jaise link bhi HTTPS ke saath normalize hote hain. Kuch websites iframe mein khulna block karti hain; unke liye New tab / browser link use karein.
+- Random naam har baar poori list mein se random chunta hai; last bacha naam zabardasti nahi aata.
+- Pahade/Table images ko board ke size limit ke hisab se compress karke add kiya jata hai.
+- Toolbox ka Shapes button white background image banane ke bajay built-in shape picker kholta hai.
+- Venn diagram mein labels badlein, color chunen, A-only / overlap / B-only region par tap karke fill karein, phir diagram board par add karein.
+
+Website deploy:
+1. ZIP extract karke `MobiPC-v14` folder ke andar ki sabhi files GitHub Pages repository ke root mein upload/replace karein.
+2. `index.html`, `ai-chat.js`, `toolbox.js`, aur `workspace-refresh.css` zaroor update karein.
+3. Deploy ke baad hard refresh karein (Ctrl+Shift+R). Browser ki local board data nahi mitani chahiye.
+4. Automated browser regression suite pass hui.
+
+Note: ZIP mein included Android APK rebuild nahi hua; is update mein website source files badle gaye hain.

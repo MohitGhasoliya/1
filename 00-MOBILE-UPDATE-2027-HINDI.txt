@@ -1,0 +1,12 @@
+MobiPC Classroom — मोबाइल अपडेट
+
+इस पैकेज में वेबसाइट और Android ऐप का सोर्स कोड है।
+• Android WebView का होम पता https://mohitghasoliya.github.io/AVM-School/ किया गया है। इसी पथ के अंदर navigation और download अनुमति है।
+• मोबाइल होम पेज के स्तंभ छोटे, रिमोट हेडर कॉम्पैक्ट, टूलबॉक्स आइकन रंगीन और टूल विंडो में +/− नियंत्रण जोड़े गए हैं।
+• मोबाइल पर टेक्स्ट के चार कोने वाले resize हैंडल दिखते हैं। सफल इमेज इम्पोर्ट के बाद इमेज पैनल बंद होता है। टूल से बोर्ड में सामग्री जोड़ने पर सक्रिय टूल विंडो बंद होती है।
+
+जरूरी: यह अपडेट लाइव वेबसाइट पर अपने-आप प्रकाशित नहीं हुआ है। फाइलें AVM-School GitHub Pages repository में अपलोड/merge करके Pages deploy करें।
+
+Android APK की जरूरी जानकारी: इस कंप्यूटर पर Android SDK/Gradle नहीं था, इसलिए नया APK नहीं बनाया गया। app-download/MobiPC-debug.apk पहले से मौजूद पुराना APK है; उसमें नया URL या नए बदलाव होने की गारंटी नहीं है। नया APK बनाने के लिए repository में यह कोड push करके GitHub Actions में “Build Android debug APK” चलाएं; Actions से MobiPC-Android-debug artifact डाउनलोड करें। चाहें तो नए app-debug.apk को app-download/MobiPC-debug.apk नाम से repository में बदलकर फिर deploy करें। पुराने ऐप को अपडेट करने के लिए नया APK इंस्टॉल करना होगा।
+
+परीक्षण: स्थानीय Chromium में 320, 360, 390px और desktop पर UI/टूल इंटरैक्शन जांचे गए। लाइव GitHub Pages, असली डिवाइस, Google sign-in, remote connection और APK build इस वातावरण में सत्यापित नहीं हुए हैं।

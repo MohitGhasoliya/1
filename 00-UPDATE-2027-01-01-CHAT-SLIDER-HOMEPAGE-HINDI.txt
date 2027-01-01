@@ -1,0 +1,13 @@
+MobiPC Classroom — Board/Lab chat, text size, campus photo
+==========================================================
+
+इस अपडेट में
+- Board और 3D Lab का chat अब उसी workspace के नाम के साथ खुलता है। Desktop पर chat side-dock होता है, tablet पर workspace को छोटा किए बिना floating panel रहता है, और phone पर साफ़ backdrop के साथ drawer खुलता है।
+- Selected text का size slider 10–200 px है। 10 px पर track खाली और 200 px पर पूरा भरता है; A−/A+ भी इन्हीं सीमाओं में रहते हैं।
+- Homepage के classroom image column में दिया गया campus photo रखा है। “View campus photo” से responsive image viewer खुलता है; close button, बाहर tap और Escape से बंद कर सकते हैं।
+- नए layout, slider endpoints, Board/Lab context और campus viewer के browser tests `tests/ui-image-chat-slider-test.cjs` में हैं।
+
+Deploy
+1. ZIP की सभी files GitHub Pages repository के root में upload/replace करें। `assets/campus-front-2027.webp`, `assets/campus-courtyard-2027.webp`, `index.html`, `classroom.css`, `remote.html`, `update.css`, `ai-chat.js` और `tests/` रखें।
+2. Publish के बाद page को hard refresh करें (Ctrl+Shift+R)। Existing local board data हटाने की जरूरत नहीं है।
+3. यह website source update है; Android APK rebuild या live website deployment इसमें नहीं किया गया।

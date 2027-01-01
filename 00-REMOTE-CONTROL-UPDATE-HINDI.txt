@@ -1,0 +1,31 @@
+MobiPC - Remote Control Center update
+
+INSTALL / UPLOAD
+1. ZIP extract karein. Saare project files ko GitHub Pages repository mein upload karein,
+   ya existing repository mein index.html aur ui2.css dono replace karein.
+2. Website ko dono devices par hard refresh / reload karein. Phone par cache clear
+   karna pad sakta hai. Is update mein Android APK ya PC agent nahi badla gaya hai.
+3. Remote session mein More (⋯) dabayein. Apps, Shortcuts, Mouse aur Viewer tabs
+   dikhenge; panel ke andar neeche scroll karke sab options dekhein.
+
+KYA NAYA HAI
+- YouTube, Google, Instagram, Maps, ChatGPT, Bing, Wikipedia, Images aur New tab.
+- Google Assistant button Google par Assistant search kholta hai. Ye Assistant app
+  ya uska microphone directly launch NAHI karta.
+- Windows ke liye 48 shortcut buttons: Select all, Copy, Paste, Cut, Undo, Redo,
+  tabs, browser, editing aur navigation. Shortcuts active remote app mein kaam karte
+  hain; PC par compatible MobiPC Agent aur owner ki control permission zaroori hai.
+- Android par Back, Home, Recent apps aur Notifications. Android app normal PC
+  keyboard shortcuts aur arbitrary apps ko launch karne ko support nahi karti.
+- Android links ke liye phone owner ki confirmation ya session approval zaroori hai.
+  PC par browser focused hona chahiye. Google Assistant button bhi ek website
+  request hai; Android ke existing approved sites aur permission rules lagu hain.
+- Existing viewer brightness/sound, touchpad, board, notes, file aur mouse controls
+  rakhe gaye hain. More khula ho to phone par touchpad chhup jata hai; More band
+  karne par wapas dikhega.
+
+TESTING
+Desktop aur mobile browser sizes mein panel, tabs, search aur controls check kiye.
+Mock data channel se PC YouTube, Select all aur Android Assistant search requests
+check hue. Asli devices, network connection aur owner permissions ke saath end-to-end
+test nahi kiya gaya hai; use karne se pahle apne devices par test karein.

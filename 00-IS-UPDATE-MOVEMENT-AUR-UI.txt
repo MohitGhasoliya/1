@@ -1,0 +1,15 @@
+MobiPC — Board movement aur UI update
+
+Is update mein:
+- Board par image/text select karke drag karte waqt element screen par pointer ke saath move hota hai. Selection ke baad background render se drag element detach hone ki problem theek ki gayi hai.
+- Drag cancel hone par original position wapas aati hai. Board background image adjustment ke waqt uska preview bhi move hota hai.
+- Desktop par board toolbar aur footer ko compact, centered card style diya gaya hai; light/dark controls aur mobile heading polish kiye gaye hain.
+- Existing app, board, lab aur connection features banaye rakhe gaye hain.
+
+Jaanch:
+- Local Chromium mein 1440x900 aur 390x844 viewport par image aur text ko drag ke beech aur pointer release ke baad test kiya. Browser pointer/mouse test tha; asli phone touchscreen test nahin kiya.
+- Local board aur 3D lab screens kholi gayi; browser JavaScript errors nahin mile. Live sign-in, remote sync, video aur sabhi tools test nahin kiye. Local testing mein online Supabase library available nahin thi.
+
+Zaroori seema:
+- Yeh poori image jaisa complete redesign nahin hai. Signed-in dashboard ka naya bento layout, mixed image/drawing multi-select, photo-realistic PBR 3D lab aur complete object catalog abhi nahin bane hain. Lab existing simplified renderer hi use karta hai.
+- App deploy nahin ki gayi. ZIP extract karke existing project ka backup lein, phir files replace karein. APK ko rebuild nahin kiya gaya.

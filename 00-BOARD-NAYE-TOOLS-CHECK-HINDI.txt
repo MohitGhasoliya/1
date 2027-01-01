@@ -1,0 +1,10 @@
+MobiPC Board: naye tools aur check
+
+1. Hand tool: Select & move aur Pan only. Pan only mein page drag hota hai, object select nahi hota.
+2. Zoom par horizontal/vertical range scrollbars dikhte hain; zoom buttons aur pinch bhi purane tarah hain.
+3. Pen ke solid, dashed aur dotted styles; size slider ke saath 1–60 number bhi likh sakte hain.
+4. Handwriting icon: ink likhen, language chunen, Recognize ink dabayen, text review karke Add text karen. Ye browser ki experimental handwriting API par depend karta hai; Hindi/English support aur accuracy browser/device par nirbhar hai. API na ho to ink safe rehta hai aur text khud type kar sakte hain. Ink apne aap delete nahi hota.
+5. Layer icon: selected image/text ko dusri image/text ke upar/niche rakhne ke liye target chuniye. Preview list mein image thumbnail aur text naam hai. Pen/shapes abhi bhi alag canvas layer par hain: image/text ke saath unka mixed layer order is update mein nahi hai.
+6. Cube, coordinate axes, sine wave, infinity shapes; lab mein chhota view-trackpad aur spacing update. Lab trackpad sirf is device ka camera view badalta hai; remote device ke camera par control ka wada nahi.
+
+Local browser tests: board startup, pan only mein text move na hona, overlapping image/text selection, image/text layer order, dashed pen data, number size, zoom sliders, handwriting unsupported fallback, mock recognition integration, basic lab open aur trackpad, desktop/mobile rendering. Actual Hindi/English recognition accuracy, real Android device, live two-device session, lab physics correctness aur remote trackpad ka end-to-end test nahi hua. Website deploy nahi ki gayi.

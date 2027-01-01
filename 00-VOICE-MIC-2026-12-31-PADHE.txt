@@ -1,0 +1,52 @@
+MobiPC Voice — नया अपडेट (31 दिसंबर 2026)
+==========================================
+इसे बाकी पुराने Voice नोट्स से ऊपर मानें। वेबसाइट का ZIP खुद deploy नहीं होता। पूरी ZIP
+की फाइलें अपनी GitHub Pages repository के root में upload/commit करें और deploy होने पर
+साइट को refresh करें। HTTPS और supported browser (जैसे Chrome/Edge, जहाँ उपलब्ध हो)
+की जरूरत है। Speech पहचान browser/phone की service पर निर्भर है और audio इंटरनेट पर
+भेजा जा सकता है।
+
+शुरू कैसे करें
+1. Home → 3D Lab के नीचे Voice खोलें। Control target में “This device” चुनें। Remote
+   connection के बिना भी Start listening दबाने पर microphone permission का prompt आना
+   चाहिए। Browser/OS में microphone Allow करें। “Requesting microphone” और फिर
+   “Microphone listening” दिखना चाहिए। अगर अनुमति पहले से दी या रोकी है तो prompt हर
+   बार नहीं आएगा: browser के site settings तथा फोन/PC के microphone permissions देखें।
+   “No microphone”, speech-service/network और unsupported browser पर error दिखता है।
+2. भाषा Hindi/Hinglish, English India आदि चुनें। “All” और “Keep listening for voice commands” default selected हैं। सीधे बोलें “open YouTube”,
+   “ओपन यूट्यूब” या “AI open YouTube”; wake phrase ज़रूरी नहीं। “Hey AI” भी वैकल्पिक prefix है।
+   हर command/sequence के बाद लगभग 2 सेकंड रुकें। एक sequence में अधिकतम 5 समर्थित
+   commands को “then”, “phir”, “fir”, “फिर”, “उसके बाद” से अलग करें। गलत पहचान
+   संभव है; यह सीमित command parser है, कोई unrestricted Gemini-जैसा AI नहीं। Keep listening बंद होने पर एक speech के बाद review करके Run दबाएँ। Text भी type करके Run कर सकते हैं।
+3. This device पर MobiPC dashboard, whiteboard, 3D Lab, सीमित scroll और supported
+   websites/search खोल सकते हैं। Board खोलने पर सुरक्षित तरीके से New/Continue चुनाव
+   करें। Browser अगर नया tab रोके तो इस साइट के लिए pop-ups allow करके फिर कोशिश करें।
+   Sequence में किसी unsupported local command पर पूरी sequence शुरू नहीं होती।
+4. “Approved connected device” में पहले पुराना supported remote control connection
+   बनाकर दूसरे device से अनुमति लें; Windows PC पर browser/सही app focus होना चाहिए।
+   All selected रहने पर command अपने आप Global या current Page में route होती है; Global/Page mode अलग से चुना जा सकता है। Remote sequence
+   सिर्फ navigation और supported website opens तक सीमित है; target/action verify करें,
+   क्योंकि remote completion का acknowledgement नहीं मिलता।
+5. Notion, Claude, ElevenLabs और email के अंदर किसी field में remote typing के लिए
+   सही field पहले खुद focus करें, फिर “type how to list” बोलें और पुष्टि करें। पूरा text
+   एक dictation रहता है; उसमें “then” बोलने से दूसरा action नहीं चलता। “send message”
+   अलग command है और दूसरी confirmation माँगता है। किसी नाम वाले पुराने chat को
+   पहचानना/खोलना, दूसरे tab का content पढ़ना या मनमाने script को ढूँढकर बदलना यह webpage
+   नहीं कर सकती। Select all / undo जैसे shortcuts focused remote field पर असर डाल सकते
+   हैं; use करने से पहले screen जाँचें। This device target से दूसरे tab/app में typing
+   या clicking उपलब्ध नहीं है।
+6. MobiPC के अंदर board/lab में जाने पर mic चालू हो तो छोटा listening indicator और Stop
+   mic बटन दिखाई देता है। Voice close, Stop mic या permission failure से सुनना बंद होता
+   है। Tab पीछे जाने पर browser/OS mic pause या बंद कर सकता है; लगातार background
+   listening की गारंटी नहीं है। वापस MobiPC tab पर लौटें; visible होने पर app best-effort
+   resume कर सकती है। छिपी tab से commands स्वतः run नहीं होते; लौटकर Run करें। Android packaged wrapper में wake mode
+   बंद है; एक बार में एक command शुरू करें। यह background voice service नहीं है।
+
+Android APK और टेस्ट
+साथ का app-download/MobiPC-debug.apk पुराने archive का APK है; इस अपडेट में नया APK
+build नहीं किया गया। Android source में भाषा सूची ठीक की गई है; उसे Android Studio से
+rebuild/install करना पड़ेगा। वेबसाइट publish करने पर ही website changes live होंगी।
+Local Chromium पर desktop/mobile mock speech, Hindi/English direct commands, 2-second
+silence debounce, AI prefix, permission error, and mock approved remote typing/confirmation जाँचे गए; मौजूदा connection tests भी पास हुए।
+असली mic, OS permission prompts, दो असली devices, Android APK, live Notion/Claude/email,
+और अलग browser tabs में background listening की end-to-end जाँच नहीं हुई है।

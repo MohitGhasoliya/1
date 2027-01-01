@@ -1,0 +1,18 @@
+MobiPC — Board aur 3D Lab UI refresh
+====================================
+
+Is update mein:
+- Board aur Lab ke header, toolbars, spacing aur controls ko saaf aur consistent kiya gaya hai.
+- Mobile par Board ka naam dikhta hai aur tool palettes neeche ke toolbar se nahi chhupte.
+- Dark mode mein Board ke buttons aur selected controls ka contrast behtar hai.
+- Existing board, drawing, pages, voice, chat aur lab ka code/controls rakhe gaye hain.
+
+Website update karne ke liye:
+1. ZIP extract karke MobiPC-v14 folder kholiye.
+2. Is folder ke ANDAR ki sabhi files aur folders ko apne GitHub Pages repository ke root mein upload/replace kijiye. Khaas taur par index.html aur nayi workspace-refresh.css dono zaroor upload honi chahiye.
+3. GitHub Pages deploy hone ke baad website kholiye. Agar purana UI dikhe, browser mein hard refresh kijiye (Ctrl+Shift+R) ya site data/cache clear kijiye.
+4. Board aur 3D Lab ko desktop aur mobile par check kijiye. Mobile toolbars mein aur controls dekhne ke liye horizontal swipe kijiye.
+
+Note: Is ZIP mein jo pehle se Android APK hai, woh naya build nahi hai. Website files update ki gayi hain; APK ko alag se rebuild karna padega agar app mein packaged website use hoti hai.
+
+Test: project ke existing automated tests pass huye; desktop aur mobile par board heading, pen, page, lab object aur theme bhi check kiye gaye.

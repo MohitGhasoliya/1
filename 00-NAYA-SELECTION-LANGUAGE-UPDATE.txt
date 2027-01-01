@@ -1,0 +1,7 @@
+MobiPC whiteboard / 3D Lab update
+
+1. खाली जगह, मिटे हुए स्ट्रोक और पिछले पेज की सिलेक्शन की जाँच ठीक की गई है। पेज बदलने पर चयन साफ होता है।
+2. 3D Lab में प्रयोग के विवरण को HI / EN बटन से हिंदी या अंग्रेज़ी में पढ़ें। भाषा बदलने से प्रयोग दोबारा शुरू नहीं होता।
+3. Badlo की जगह Next है; इससे अगला प्रयोग खुलेगा। प्रयोगों की सूची Laws / Prayog से खोलें।
+
+GitHub Pages: ZIP की सामग्री repository के root में रखें और index.html तथा ui2.css अपडेट/commit करें। दोनों डिवाइस पर Ctrl+F5 या hard refresh करें। आपकी board की local data को हटाना आवश्यक नहीं है। ZIP में मौजूद Android APK नया rebuild नहीं है।
